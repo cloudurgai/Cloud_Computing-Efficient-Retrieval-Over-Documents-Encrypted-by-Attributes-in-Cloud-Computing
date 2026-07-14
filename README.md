@@ -1,0 +1,2 @@
+# Cloud_Computing-Efficient-Retrieval-Over-Documents-Encrypted-by-Attributes-in-Cloud-Computing
+**Efficient Retrieval Over Documents Encrypted by Attributes in Cloud Computing** is a secure cloud-based system that uses Attribute-Based Encryption (ABE) to protect sensitive documents. It enables fine-grained access control, secure keyword search over encrypted data, and efficient document retrieval while ensuring data privacy, confidentiality.
